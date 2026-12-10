@@ -1,0 +1,39 @@
+{
+  "invoice": {
+    "number": "GET-2026-0359",
+    "date": "10-Dec-2026",
+    "payment_mode": "Cash"
+  },
+  "customer": {
+    "name": "CUSTOMER",
+    "address": "",
+    "mobile": "",
+    "place_of_supply": "West Bengal"
+  },
+  "description": "",
+  "items": [
+    {
+      "sl_no": "1",
+      "name": "BLUFIRE FIRE WIRELESS BT SOUNDBAR",
+      "qty": "1",
+      "mrp": "1599.00",
+      "rate": "750.00",
+      "amount": "750.00",
+      "model": "",
+      "colour": "",
+      "ram": "",
+      "rom": "",
+      "imei1": "",
+      "imei2": "",
+      "warranty": "No Warranty"
+    }
+  ],
+  "total": {
+    "total_amount": "750.00",
+    "round_off": "0.00",
+    "net": "750.00",
+    "due": "0.00",
+    "paid": "750.00",
+    "amount_in_words": "Rupees Seven Hundred and Fifty Only"
+  }
+}
