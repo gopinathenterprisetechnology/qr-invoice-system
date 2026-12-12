@@ -1,0 +1,39 @@
+{
+  "invoice": {
+    "number": "GET-2026-0361",
+    "date": "12-Dec-2026",
+    "payment_mode": "Cash"
+  },
+  "customer": {
+    "name": "CUSTOMER",
+    "address": "",
+    "mobile": "",
+    "place_of_supply": "West Bengal"
+  },
+  "description": "",
+  "items": [
+    {
+      "sl_no": "1",
+      "name": "HEADPHONE BIRDS",
+      "qty": "10",
+      "mrp": "10.00",
+      "rate": "4.50",
+      "amount": "45.00",
+      "model": "",
+      "colour": "",
+      "ram": "",
+      "rom": "",
+      "imei1": "",
+      "imei2": "",
+      "warranty": "No Warranty"
+    }
+  ],
+  "total": {
+    "total_amount": "45.00",
+    "round_off": "0.00",
+    "net": "45.00",
+    "due": "0.00",
+    "paid": "45.00",
+    "amount_in_words": "Rupees Forty Five Only"
+  }
+}
