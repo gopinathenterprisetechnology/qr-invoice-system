@@ -31,9 +31,9 @@
   "total": {
     "total_amount": "460.00",
     "round_off": "0.00",
-    "net": "460.00",
+    "net": "10.00",
     "due": "0.00",
-    "paid": "460.00",
-    "amount_in_words": "Rupees Four Hundred and Sixty Only"
+    "paid": "10.00",
+    "amount_in_words": "Rupees Ten Only"
   }
 }
